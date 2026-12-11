@@ -107,8 +107,8 @@ section { padding-block: 56px; border-top: 1px solid var(--rule); scroll-margin-
 .venture-logo { display: block; width: 172px; max-width: 100%; height: auto; background: #f7eee0; padding: 10px 14px; margin: 0 0 22px; }
 .venture p { color: var(--muted); margin: 0 0 22px; max-width: 52ch; }
 .venture .kitchens { margin-bottom: 28px; }
-.gallery.two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 44px; }
-.gallery.two img { aspect-ratio: 4 / 3; }
+.gallery.variants { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 44px; }
+.gallery.variants img { aspect-ratio: 1; }
 
 /* events */
 .event-note { font-style: italic; color: var(--muted); margin: -20px 0 32px; max-width: 60ch; }
@@ -163,8 +163,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
   .hero { padding-block: 44px 48px; }
   section { padding-block: 44px; break-inside: avoid; }
   #ratcha { padding-block: 36px; }
-  .gallery.two { margin-top: 28px; }
-  .gallery.two img { aspect-ratio: 3 / 2; }
+  .gallery.variants { margin-top: 28px; }
   .dish, .gallery figure, .venture, .book { break-inside: avoid; }
   .book-cover { transform: none; }
   .contact { padding-block: 56px 48px; }
@@ -217,6 +216,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
         <img class="venture-logo" src="img/ratcha-logo.png" alt="Rátchá, Tiramisu in a Bucket logo" width="380" height="230" loading="lazy">
         <p>Rátchá is the tiramisu pre-order brand I co-founded in Tangerang Selatan. I lead recipe development and production: coffee-dipped biscuits layered with soft, alcohol-free mascarpone cream, finished with a dusting on top and packed in clear buckets.</p>
         <ul class="kitchens">
+          <li><span>Flavours</span><span>Classic · Matcha · Thai Tea</span></li>
           <li><span>Sizes</span><span>300 ml · 500 ml · 1 L buckets</span></li>
           <li><span>First run</span><span>Christmas 2026 pre-order</span></li>
           <li><span>Delivery</span><span>Chilled across Jabodetabek, pickup in BSD</span></li>
@@ -227,9 +227,10 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
         </div>
       </div>
     </div>
-    <div class="gallery two">
-      <figure><img src="img/ratcha-classic.jpg" alt="Classic tiramisu bucket with cocoa dusting and a spoon" loading="lazy"><figcaption>Classic Tiramisu</figcaption></figure>
-      <figure><img src="img/ratcha-layers.jpg" alt="Close-up cross-section of the tiramisu layers" loading="lazy"><figcaption>The Layers</figcaption></figure>
+    <div class="gallery variants">
+      <figure><img src="img/ratcha-classic.jpg" alt="Classic tiramisu bucket with cocoa dusting and a spoon" loading="lazy"><figcaption>Classic</figcaption></figure>
+      <figure><img src="img/ratcha-matcha.jpg" alt="Matcha tiramisu bucket dusted with matcha" loading="lazy"><figcaption>Matcha</figcaption></figure>
+      <figure><img src="img/ratcha-thai-tea.jpg" alt="Thai tea tiramisu bucket beside a tin of Thai tea mix" loading="lazy"><figcaption>Thai Tea</figcaption></figure>
     </div>
   </section>
 
