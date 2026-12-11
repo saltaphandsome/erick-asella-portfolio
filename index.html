@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Portfolio of Muhammad Erick Asella, commis chef: dishes from UNO MAS at Centara Grand and Le Cordon Bleu Dusit.">
+<meta name="description" content="Portfolio of Muhammad Erick Asella, commis chef: dishes from UNO MAS at Centara Grand and Le Cordon Bleu Dusit, and Rátchá, the tiramisu brand he co-founded.">
 <title>Muhammad Erick Asella</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,6 +100,16 @@ section { padding-block: 56px; border-top: 1px solid var(--rule); scroll-margin-
 .btn.ghost { background: transparent; color: var(--gold); }
 .btn.ghost:hover { background: var(--gold); color: var(--bg); }
 
+/* venture: Rátchá */
+.venture { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 48px; align-items: center; }
+.venture-feature { margin: 0; border: 1px solid var(--rule); padding: 6px; background: var(--surface); }
+.venture-feature img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.venture-logo { display: block; width: 172px; max-width: 100%; height: auto; background: #f7eee0; padding: 10px 14px; margin: 0 0 22px; }
+.venture p { color: var(--muted); margin: 0 0 22px; max-width: 52ch; }
+.venture .kitchens { margin-bottom: 28px; }
+.gallery.square { margin-top: 44px; }
+.gallery.square img { aspect-ratio: 1; }
+
 /* events */
 .event-note { font-style: italic; color: var(--muted); margin: -20px 0 32px; max-width: 60ch; }
 .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
@@ -118,6 +128,7 @@ section { padding-block: 56px; border-top: 1px solid var(--rule); scroll-margin-
 .lines a.val { display: block; text-decoration-color: var(--rule); text-underline-offset: 4px; user-select: text; }
 .lines a.val:hover { text-decoration-color: var(--gold); }
 footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var(--muted); }
+.print-only { display: none; }
 
 @media (max-width: 880px) {
   .hero { grid-template-columns: 1fr; gap: 40px; padding-block: 48px 64px; }
@@ -125,6 +136,8 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .book { grid-template-columns: 1fr; gap: 32px; }
   .book-cover { max-width: 320px; }
+  .venture { grid-template-columns: 1fr; gap: 32px; }
+  .venture-feature { max-width: 420px; }
 }
 @media (max-width: 520px) {
   body { font-size: 16px; }
@@ -138,6 +151,23 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
   .triptych img:nth-child(2) { transform: translateY(16px); }
   nav .mark { display: none; }
 }
+
+/* print / PDF: one dark page per spread of content, no nav, nothing split mid-dish */
+@media print {
+  @page { size: A4; margin: 0; }
+  html { scroll-behavior: auto; }
+  html, body { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { padding-left: 64px; padding-right: 64px; }
+  body::before { display: none; }
+  nav { display: none; }
+  .hero { padding-block: 56px 64px; }
+  section { padding-block: 44px; break-inside: avoid; }
+  .dish, .gallery figure, .venture, .book { break-inside: avoid; }
+  .book-cover { transform: none; }
+  .contact { padding-block: 56px 48px; }
+  .print-only { display: inline; }
+  footer a { text-decoration: none; }
+}
 </style>
 </head>
 <body>
@@ -145,6 +175,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
 <nav>
   <div class="wrap">
     <a class="mark" href="#top">M. Erick Asella</a>
+    <a class="label" href="#ratcha">Rátchá</a>
     <a class="label" href="#cold-starters">Starters</a>
     <a class="label" href="#canapes">Canapés</a>
     <a class="label" href="#spanish">Spanish</a>
@@ -160,8 +191,9 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
     <div>
       <span class="label eyebrow">Commis Chef · Portfolio</span>
       <h1>Muhammad <em>Erick Asella</em></h1>
-      <p class="intro">Selected dishes and service work from the line at UNO MAS, Centara Grand, classical training at Le Cordon Bleu Dusit, and my own creations.</p>
+      <p class="intro">Selected dishes and service work from the line at UNO MAS, Centara Grand, classical training at Le Cordon Bleu Dusit, my own creations, and Rátchá, the tiramisu brand I co-founded.</p>
       <ul class="kitchens">
+        <li><span>Rátchá · Co-founder</span><span>Tiramisu in a bucket</span></li>
         <li><span>UNO MAS · Centara Grand</span><span>Spanish kitchen</span></li>
         <li><span>Le Cordon Bleu Dusit</span><span>French cuisine</span></li>
         <li><span>Personal creations</span><span>Canapés &amp; starters</span></li>
@@ -173,6 +205,33 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
       <img src="img/hero-3.jpg" alt="Erick in black chef jacket beside a banana-leaf spread">
     </div>
   </header>
+
+  <section id="ratcha">
+    <div class="course-head"><h2>Rátchá <em>Tiramisu in a Bucket</em></h2><span class="label">Co-founder · Head of production · Since Nov 2026</span></div>
+    <div class="venture">
+      <figure class="venture-feature"><img src="img/ratcha-feature.jpg" alt="Rátchá tiramisu buckets on a wooden board with coffee beans" loading="lazy"></figure>
+      <div>
+        <img class="venture-logo" src="img/ratcha-logo.jpg" alt="Rátchá, Tiramisu in a Bucket logo" width="910" height="530" loading="lazy">
+        <p>Rátchá is the tiramisu pre-order brand I co-founded in Tangerang Selatan. I lead recipe development and production: coffee-dipped biscuits layered with soft, alcohol-free mascarpone cream, finished with a dusting on top and packed in clear buckets.</p>
+        <ul class="kitchens">
+          <li><span>Flavours</span><span>Classic · Matcha · Thai Tea</span></li>
+          <li><span>Sizes</span><span>300 ml · 500 ml · 1 L buckets</span></li>
+          <li><span>First run</span><span>Christmas 2026 pre-order</span></li>
+          <li><span>Delivery</span><span>Chilled across Jabodetabek, pickup in BSD</span></li>
+        </ul>
+        <div class="book-actions">
+          <a class="btn" href="https://www.instagram.com/ratchamisu/" target="_blank" rel="noopener">Instagram @ratchamisu</a>
+          <a class="btn ghost" href="https://ratchamisu.netlify.app/" target="_blank" rel="noopener">Order site</a>
+        </div>
+      </div>
+    </div>
+    <div class="gallery square">
+      <figure><img src="img/ratcha-classic.jpg" alt="Classic tiramisu bucket with cocoa dusting and a spoon" loading="lazy"><figcaption>Classic</figcaption></figure>
+      <figure><img src="img/ratcha-matcha.jpg" alt="Matcha tiramisu bucket dusted with matcha" loading="lazy"><figcaption>Matcha</figcaption></figure>
+      <figure><img src="img/ratcha-thai-tea.jpg" alt="Thai tea tiramisu bucket beside a tin of Thai tea mix" loading="lazy"><figcaption>Thai Tea</figcaption></figure>
+      <figure><img src="img/ratcha-layers.jpg" alt="Cross-section of the tiramisu layers above two buckets" loading="lazy"><figcaption>The Layers</figcaption></figure>
+    </div>
+  </section>
 
   <section id="cold-starters">
     <div class="course-head"><h2>Cold <em>Starters</em></h2><span class="label">4 dishes</span></div>
@@ -268,6 +327,6 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--rule); color: var
   </section>
 </main>
 
-<footer><div class="wrap label">Muhammad Erick Asella · Commis Chef</div></footer>
+<footer><div class="wrap label">Muhammad Erick Asella · Commis Chef<span class="print-only"> · <a href="https://erickasella-portfolio.vercel.app/">erickasella-portfolio.vercel.app</a></span></div></footer>
 </body>
 </html>
